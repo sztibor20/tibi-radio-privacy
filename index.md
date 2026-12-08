@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Rádió (de.tibi.radio)
 
-Stand: 7. Dezember 2026
+Stand: 8. Dezember 2026
 
 ## Verantwortlicher
 
@@ -25,8 +25,10 @@ Benutzerkonto, keine Analyse- oder Tracking-Dienste und keine Werbung.
 ## Lokal gespeicherte Daten
 
 Senderliste, Favoriten, Podcast-Abos mit Wiedergabepositionen,
-Spotify-Favoriten und Einstellungen werden ausschließlich lokal
-auf dem Gerät gespeichert. Sie werden beim Deinstallieren der App oder
+heruntergeladene Podcast-Folgen, Spotify-Favoriten, ausgewählte
+YouTube-Kanäle, die je Sender gelernte Lautstärkeanpassung, per
+IP-Adresse hinzugefügte Lautsprecher und Einstellungen werden
+ausschließlich lokal auf dem Gerät gespeichert. Sie werden beim Deinstallieren der App oder
 beim Löschen der App-Daten vollständig entfernt.
 
 ## Netzwerkverbindungen
@@ -35,7 +37,8 @@ Die App verbindet sich nur mit:
 
 - den Streaming-Servern der vom Nutzer gewählten Radiosender,
 - der öffentlichen Radio-Browser-API (radio-browser.info), wenn nach
-  Sendern gesucht wird,
+  Sendern gesucht oder ein fehlendes Senderlogo ergänzt wird,
+- den Websites der Radiosender, um deren Logo zu laden,
 - den RSS-Feeds der vom Nutzer hinzugefügten Podcasts und den Servern,
   auf denen deren Audiodateien und Coverbilder liegen,
 - der iTunes Search API von Apple (itunes.apple.com), wenn nach Podcasts
@@ -54,6 +57,21 @@ App spielt YouTube-Inhalte nicht selbst ab.
 Dabei erhält der jeweilige Server technisch bedingt die IP-Adresse des
 Geräts. Für deren Verarbeitung ist der jeweilige Anbieter
 verantwortlich; es gelten dessen Datenschutzbestimmungen.
+
+## Lautsprecher im lokalen Netzwerk
+
+Mit „An Lautsprecher senden“ sucht die App im lokalen Netzwerk nach
+Lautsprechern und Streaming-Geräten (UPnP/DLNA, z. B. Bose SoundTouch,
+sowie Google Cast) und steuert das ausgewählte Gerät. Dabei werden nur
+die Adresse des Streams bzw. der Podcast-Folge, Titel und Sendername sowie
+Steuerbefehle (Wiedergabe, Pause, Lautstärke, Position) an das Gerät im
+eigenen Netzwerk übertragen; das Gerät ruft den Stream anschließend selbst
+beim Radiosender bzw. Podcast-Anbieter ab. Die Suche (SSDP) und die
+Steuerung finden ausschließlich im lokalen Netzwerk statt; dabei werden
+keine Daten über das Internet an die Tila-Solutions GmbH oder an Dritte
+übermittelt. Für Google Cast nutzt die App die Google-Play-Dienste auf dem
+Gerät; für deren Verarbeitung gelten die Datenschutzbestimmungen von
+Google.
 
 ## Android Auto
 

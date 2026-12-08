@@ -1,4 +1,4 @@
-# Datenschutzerklärung – Rádió (de.tibi.radio)
+# Datenschutzerklärung – Hullám (de.tibi.radio)
 
 Stand: 8. Dezember 2026
 

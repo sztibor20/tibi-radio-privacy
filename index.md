@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Hullám (de.tibi.radio)
 
-Stand: 8. Dezember 2026
+Stand: 9. Dezember 2026
 
 ## Verantwortlicher
 
@@ -27,8 +27,11 @@ Benutzerkonto, keine Analyse- oder Tracking-Dienste und keine Werbung.
 Senderliste, Favoriten, Podcast-Abos mit Wiedergabepositionen,
 heruntergeladene Podcast-Folgen, Spotify-Favoriten, ausgewählte
 YouTube-Kanäle, die je Sender gelernte Lautstärkeanpassung, per
-IP-Adresse hinzugefügte Lautsprecher und Einstellungen werden
-ausschließlich lokal auf dem Gerät gespeichert. Sie werden beim Deinstallieren der App oder
+IP-Adresse hinzugefügte Lautsprecher, das gewählte Spotify-Speicherziel
+und Einstellungen werden ausschließlich lokal auf dem Gerät gespeichert.
+Die Zugangsschlüssel (Tokens) für die Spotify-Verbindung werden
+verschlüsselt gespeichert (Schlüssel im Android Keystore) und sind von
+Backups und Geräteübertragungen ausgenommen. Sie werden beim Deinstallieren der App oder
 beim Löschen der App-Daten vollständig entfernt.
 
 ## Netzwerkverbindungen
@@ -46,7 +49,9 @@ Die App verbindet sich nur mit:
 - den öffentlichen Kanal-Feeds von YouTube (youtube.com), um die neuesten
   Videos ausgewählter Kanäle anzuzeigen,
 - der öffentlichen oEmbed-Schnittstelle von Spotify (open.spotify.com), um
-  Titel und Cover eines hinzugefügten Spotify-Links abzurufen.
+  Titel und Cover eines hinzugefügten Spotify-Links abzurufen,
+- der Spotify Web API (accounts.spotify.com, api.spotify.com), wenn der
+  Nutzer „In Spotify speichern“ verwendet (siehe unten).
 
 Die Spotify-Funktion steuert die auf dem Gerät installierte Spotify-App
 über das Spotify App Remote SDK; die Wiedergabe erfolgt in der
@@ -57,6 +62,26 @@ App spielt YouTube-Inhalte nicht selbst ab.
 Dabei erhält der jeweilige Server technisch bedingt die IP-Adresse des
 Geräts. Für deren Verarbeitung ist der jeweilige Anbieter
 verantwortlich; es gelten dessen Datenschutzbestimmungen.
+
+## In Spotify speichern
+
+Verbindet der Nutzer in den Einstellungen sein Spotify-Konto („In Spotify
+speichern“), meldet er sich auf der Seite von Spotify an und erteilt der
+App dort die Berechtigung, seine Playlists zu lesen und zu ändern sowie
+Titel in seiner Bibliothek („Lieblingssongs“) zu speichern
+(Autorisierungsverfahren OAuth mit PKCE). Die App erhält dabei kein
+Spotify-Passwort, sondern nur zeitlich begrenzte Zugangsschlüssel, die
+ausschließlich auf dem Gerät gespeichert werden.
+
+Mit dieser Berechtigung ruft die App bei Spotify den Anzeigenamen des
+Kontos und die Liste der eigenen Playlists ab, sucht Titel und speichert
+sie in der gewählten Playlist oder in den Lieblingssongs. Dabei werden
+Suchbegriffe (Interpret und Titel) und die zu speichernden Titel an
+Spotify übermittelt. Für diese Verarbeitung ist Spotify verantwortlich;
+es gelten die Datenschutzbestimmungen von Spotify. Die Verbindung lässt
+sich jederzeit in den Einstellungen trennen; die App löscht dann ihre
+Zugangsschlüssel. Zusätzlich kann die Berechtigung im Spotify-Konto
+unter „Apps verwalten“ widerrufen werden.
 
 ## Lautsprecher im lokalen Netzwerk
 

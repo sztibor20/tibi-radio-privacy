@@ -80,7 +80,8 @@ ausschließlich auf dem Gerät gespeichert werden.
 Mit dieser Berechtigung ruft die App bei Spotify den Anzeigenamen des
 Kontos und die Liste der eigenen Playlists ab, sucht Titel und speichert
 sie in der gewählten Playlist oder in den Lieblingssongs. Dabei werden
-Suchbegriffe (Interpret und Titel) und die zu speichernden Titel an
+Suchbegriffe (Interpret und Titel bzw. der ISRC-Code der erkannten
+Aufnahme) und die zu speichernden Titel an
 Spotify übermittelt. Für diese Verarbeitung ist Spotify verantwortlich;
 es gelten die Datenschutzbestimmungen von Spotify. Die Verbindung lässt
 sich jederzeit in den Einstellungen trennen; die App löscht dann ihre
@@ -97,7 +98,11 @@ enthält keine eigenen Schlüssel. Nur wenn der Nutzer die Taste
 „In Spotify speichern“ drückt, sendet die App eine kurze Audioprobe
 (etwa 12 bis 15 Sekunden der gerade gespielten Wiedergabe, aus dem
 Player selbst, ohne Mikrofon) an diesen Dienst und erhält Interpret und
-Titel zurück. Ist in den Einstellungen die Option „Wenn nicht erkannt,
+Titel zurück (bei AudD und ACRCloud zusätzlich den ISRC-Code der
+Aufnahme). Die Audioprobe wird nur für diese Anfrage im Arbeitsspeicher
+gebildet und von der App weder gespeichert noch protokolliert; vom
+laufenden Programm hält der Player nur die letzten rund 20 Sekunden im
+Arbeitsspeicher, beim Senderwechsel werden sie verworfen. Ist in den Einstellungen die Option „Wenn nicht erkannt,
 den nächsten Dienst versuchen“ eingeschaltet (standardmäßig aus), kann
 die Probe nacheinander auch an die weiteren eingerichteten Dienste gehen.
 

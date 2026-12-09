@@ -27,8 +27,8 @@ Benutzerkonto, keine Analyse- oder Tracking-Dienste und keine Werbung.
 Senderliste, Favoriten, Podcast-Abos mit Wiedergabepositionen,
 heruntergeladene Podcast-Folgen, Spotify-Favoriten, ausgewählte
 YouTube-Kanäle, die je Sender gelernte Lautstärkeanpassung, per
-IP-Adresse hinzugefügte Lautsprecher, das gewählte Spotify-Speicherziel
-und Einstellungen werden ausschließlich lokal auf dem Gerät gespeichert.
+IP-Adresse hinzugefügte Lautsprecher, das gewählte Spotify-Speicherziel,
+die Liste der gespeicherten Songs und Einstellungen werden ausschließlich lokal auf dem Gerät gespeichert.
 Die Zugangsschlüssel (Tokens) für die Spotify-Verbindung werden
 verschlüsselt gespeichert (Schlüssel im Android Keystore) und sind von
 Backups und Geräteübertragungen ausgenommen. Sie werden beim Deinstallieren der App oder
@@ -51,7 +51,11 @@ Die App verbindet sich nur mit:
 - der öffentlichen oEmbed-Schnittstelle von Spotify (open.spotify.com), um
   Titel und Cover eines hinzugefügten Spotify-Links abzurufen,
 - der Spotify Web API (accounts.spotify.com, api.spotify.com), wenn der
-  Nutzer „In Spotify speichern“ verwendet (siehe unten).
+  Nutzer „In Spotify speichern“ verwendet (siehe unten),
+- dem vom Nutzer gewählten Dienst zur Songerkennung – AudioTag
+  (audiotag.info), AudD (audd.io) oder ACRCloud (acrcloud.com) –, wenn
+  ein Titel ohne Songtitel des Senders gespeichert werden soll (siehe
+  unten).
 
 Die Spotify-Funktion steuert die auf dem Gerät installierte Spotify-App
 über das Spotify App Remote SDK; die Wiedergabe erfolgt in der
@@ -82,6 +86,29 @@ es gelten die Datenschutzbestimmungen von Spotify. Die Verbindung lässt
 sich jederzeit in den Einstellungen trennen; die App löscht dann ihre
 Zugangsschlüssel. Zusätzlich kann die Berechtigung im Spotify-Konto
 unter „Apps verwalten“ widerrufen werden.
+
+## Songerkennung
+
+Sendet ein Radiosender keinen verwertbaren Songtitel, kann die App den
+gerade laufenden Titel erkennen lassen. Dazu wählt der Nutzer in den
+Einstellungen einen Erkennungsdienst (AudioTag, AudD oder ACRCloud) und
+hinterlegt seinen eigenen Zugangsschlüssel dieses Dienstes; die App
+enthält keine eigenen Schlüssel. Nur wenn der Nutzer die Taste
+„In Spotify speichern“ drückt, sendet die App eine kurze Audioprobe
+(etwa 12 bis 15 Sekunden der gerade gespielten Wiedergabe, aus dem
+Player selbst, ohne Mikrofon) an diesen Dienst und erhält Interpret und
+Titel zurück. Ist in den Einstellungen die Option „Wenn nicht erkannt,
+den nächsten Dienst versuchen“ eingeschaltet (standardmäßig aus), kann
+die Probe nacheinander auch an die weiteren eingerichteten Dienste gehen.
+
+Die Audioprobe enthält nur das Radioprogramm, keine Aufnahmen aus der
+Umgebung. Für die Verarbeitung ist der jeweilige Dienst verantwortlich;
+es gelten dessen Datenschutzbestimmungen. Die Zugangsschlüssel werden
+verschlüsselt auf dem Gerät gespeichert (Schlüssel im Android Keystore),
+nicht angezeigt, nicht protokolliert und weder exportiert noch in
+Backups übernommen. Die Liste „Gespeicherte Songs“ (Zeit, Sender,
+Interpret und Titel, Quelle, Spotify-Link) liegt nur lokal auf dem Gerät
+und umfasst höchstens 500 Einträge.
 
 ## Lautsprecher im lokalen Netzwerk
 

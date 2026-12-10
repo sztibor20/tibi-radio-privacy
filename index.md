@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Hullám (de.tibi.radio)
 
-Stand: 9. Dezember 2026
+Stand: 10. Dezember 2026
 
 ## Verantwortlicher
 
@@ -53,7 +53,8 @@ Die App verbindet sich nur mit:
 - der Spotify Web API (accounts.spotify.com, api.spotify.com), wenn der
   Nutzer „In Spotify speichern“ verwendet (siehe unten),
 - dem vom Nutzer gewählten Dienst zur Songerkennung – AudioTag
-  (audiotag.info), AudD (audd.io) oder ACRCloud (acrcloud.com) –, wenn
+  (audiotag.info), AudD (audd.io; Standard-API oder Agent-API mit
+  Prepaid-Guthaben) oder ACRCloud (acrcloud.com) –, wenn
   ein Titel ohne Songtitel des Senders gespeichert werden soll (siehe
   unten).
 
@@ -106,11 +107,23 @@ Arbeitsspeicher, beim Senderwechsel werden sie verworfen. Ist in den Einstellung
 den nächsten Dienst versuchen“ eingeschaltet (standardmäßig aus), kann
 die Probe nacheinander auch an die weiteren eingerichteten Dienste gehen.
 
+AudD kann auf zwei Wegen genutzt werden: mit dem API-Token eines
+AudD-Kontos (api.audd.io) oder mit einem eigenen Schlüssel der
+AudD-Agent-API mit Prepaid-Guthaben (Schlüssel beginnt mit „agt_“;
+Erkennung über api.audd.io/agent/recognize). Beim Prepaid-Weg fragt die
+App außerdem bei dashboard-api.audd.io den Stand des Guthabens und dessen
+Ablaufdatum ab (beim Verbindungstest und beim Öffnen der Einstellungen;
+dabei wird keine Audioprobe gesendet) und zeigt beides in den
+Einstellungen an. Die App verkauft kein Guthaben und enthält keine
+Kauf- oder Bezahlfunktion; ein Guthaben erwirbt der Nutzer
+gegebenenfalls außerhalb der App direkt bei AudD.
+
 Die Audioprobe enthält nur das Radioprogramm, keine Aufnahmen aus der
 Umgebung. Für die Verarbeitung ist der jeweilige Dienst verantwortlich;
 es gelten dessen Datenschutzbestimmungen. Die Zugangsschlüssel werden
 verschlüsselt auf dem Gerät gespeichert (Schlüssel im Android Keystore),
-nicht angezeigt, nicht protokolliert und weder exportiert noch in
+nicht angezeigt (zur Unterscheidung höchstens die letzten vier Zeichen),
+nicht protokolliert und weder exportiert noch in
 Backups übernommen. Die Liste „Gespeicherte Songs“ (Zeit, Sender,
 Interpret und Titel, Quelle, Spotify-Link) liegt nur lokal auf dem Gerät
 und umfasst höchstens 500 Einträge.

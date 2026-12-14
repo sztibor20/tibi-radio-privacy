@@ -52,8 +52,11 @@ Android-Einstellungen ausschalten.
 Zusätzlich kann der Nutzer seine Einstellungen manuell in eine
 JSON-Datei exportieren und wieder importieren. Den Speicherort (z. B. das
 Gerät oder Google Drive) wählt er selbst über die Dateiauswahl von
-Android; die App selbst lädt nichts hoch. Zugangsschlüssel, Tokens und
-die Spotify-Anmeldung sind in der Datei nicht enthalten.
+Android; die App selbst lädt nichts hoch. Die Datei enthält Sender,
+Podcast-Abos, YouTube-Quellen, Spotify-Favoriten (Links) und
+Einstellungen, darunter den gewählten AudD-Modus. Zugangsschlüssel,
+Tokens, die Spotify-Anmeldung und gekoppelte Bluetooth-Geräte sind in der
+Datei nicht enthalten.
 
 ## Netzwerkverbindungen
 

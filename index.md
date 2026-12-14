@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Hullám (de.tibi.radio)
 
-Stand: 10. Dezember 2026
+Stand: 14. Dezember 2026
 
 ## Verantwortlicher
 
@@ -33,6 +33,27 @@ Die Zugangsschlüssel (Tokens) für die Spotify-Verbindung werden
 verschlüsselt gespeichert (Schlüssel im Android Keystore) und sind von
 Backups und Geräteübertragungen ausgenommen. Sie werden beim Deinstallieren der App oder
 beim Löschen der App-Daten vollständig entfernt.
+
+## Sicherung und Export der Einstellungen
+
+Die App nutzt die automatische Sicherung von Android (Auto Backup). Ist
+sie auf dem Gerät eingeschaltet, sichert Android die Einstellungen, die
+Senderliste, die Podcast-Abos, die ausgewählten YouTube-Kanäle und die
+Liste der gespeicherten Songs im Google-Konto des Nutzers und stellt sie
+bei einer Neuinstallation oder auf einem neuen Gerät wieder her. Die
+Sicherung verwaltet Android bzw. Google; die Tila-Solutions GmbH hat
+darauf keinen Zugriff. Ausgenommen sind die Zugangsschlüssel der
+Erkennungsdienste, die Spotify-Anmeldung, zwischengespeicherte Bilder und
+heruntergeladene Podcast-Folgen; nach einer Wiederherstellung weist die
+App darauf hin, wenn Schlüssel oder die Spotify-Anmeldung neu eingegeben
+werden müssen. Die automatische Sicherung lässt sich in den
+Android-Einstellungen ausschalten.
+
+Zusätzlich kann der Nutzer seine Einstellungen manuell in eine
+JSON-Datei exportieren und wieder importieren. Den Speicherort (z. B. das
+Gerät oder Google Drive) wählt er selbst über die Dateiauswahl von
+Android; die App selbst lädt nichts hoch. Zugangsschlüssel, Tokens und
+die Spotify-Anmeldung sind in der Datei nicht enthalten.
 
 ## Netzwerkverbindungen
 
@@ -112,7 +133,8 @@ AudD-Kontos (api.audd.io) oder mit einem eigenen Schlüssel der
 AudD-Agent-API mit Prepaid-Guthaben (Schlüssel beginnt mit „agt_“;
 Erkennung über api.audd.io/agent/recognize). Beim Prepaid-Weg fragt die
 App außerdem bei dashboard-api.audd.io den Stand des Guthabens und dessen
-Ablaufdatum ab (beim Verbindungstest und beim Öffnen der Einstellungen;
+Ablaufdatum ab (beim Verbindungstest und beim Öffnen der Einstellungen,
+dort höchstens einmal pro Minute;
 dabei wird keine Audioprobe gesendet) und zeigt beides in den
 Einstellungen an. Die App verkauft kein Guthaben und enthält keine
 Kauf- oder Bezahlfunktion; ein Guthaben erwirbt der Nutzer
@@ -142,6 +164,20 @@ keine Daten über das Internet an die Tila-Solutions GmbH oder an Dritte
 übermittelt. Für Google Cast nutzt die App die Google-Play-Dienste auf dem
 Gerät; für deren Verarbeitung gelten die Datenschutzbestimmungen von
 Google.
+
+## Automatischer Start mit Bluetooth-Geräten
+
+Wählt der Nutzer in den Einstellungen Bluetooth-Geräte aus (z. B.
+Kopfhörer, Autoradio oder Lautsprecher), verknüpft Android diese Geräte
+über den Companion Device Manager mit der App. Die App speichert dazu
+lokal den Gerätenamen, die Bluetooth-Adresse und die Kennung der
+Verknüpfung und erfährt von Android, wann ein verknüpftes Gerät in
+Reichweite kommt, um dann den zuletzt gehörten Sender zu starten. Diese
+Angaben verlassen das Gerät nicht und werden nicht an die
+Tila-Solutions GmbH oder an Dritte übermittelt. Die Berechtigung
+„Geräte in der Nähe“ (Bluetooth-Verbindung) wird erst beim Einschalten
+der Funktion angefragt. Eine Verknüpfung kann jederzeit in der App
+gelöscht werden.
 
 ## Android Auto
 

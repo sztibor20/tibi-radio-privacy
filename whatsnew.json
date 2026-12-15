@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "versions": [
+    {
+      "version": "1.7.2",
+      "notes": {
+        "en-US": ["What's new after every update: if you skipped a version, its changes are shown too.", "About: expand to see what's new in earlier versions."],
+        "hu-HU": ["Újdonságok minden frissítés után: ha kimaradt egy verzió, annak a pontjai is megjelennek.", "Névjegy: az előző verziók újdonságai lenyitva is megnézhetők."],
+        "de-DE": ["Neuigkeiten nach jedem Update: Wurde eine Version übersprungen, erscheinen auch deren Punkte.", "Info: Die Neuigkeiten früherer Versionen lassen sich aufklappen."]
+      }
+    },
+    {
+      "version": "1.7.1",
+      "notes": {
+        "en-US": ["No more badge on the app icon: an unreachable speaker no longer posts a notification.", "If it doesn't respond right after sending, you'll see a short message and the phone keeps playing; later only the cast icon shows it.", "Notifications now use the app language.", "Bluetooth auto-start: adding a device now lists your already paired headphones and speakers by name first.", "Android Auto: \"next\" follows the order of the grid."],
+        "hu-HU": ["Nem marad jelvény az app ikonján: a hangszóró elérhetetlensége már nem ad értesítést.", "Ha küldés után nem válaszol, rövid üzenet jelenik meg, és a telefon szól tovább; később csak a cast-ikon jelzi.", "Az értesítések az app nyelvén jelennek meg.", "Bluetooth-indítás: az eszköz hozzáadásakor először a már párosított fülhallgatók és hangszórók listája jelenik meg névvel.", "Android Auto: a „következő” a rács sorrendjét követi."],
+        "de-DE": ["Kein Badge mehr am App-Symbol: Ist ein Lautsprecher nicht erreichbar, gibt es keine Benachrichtigung mehr.", "Antwortet er direkt nach dem Senden nicht, erscheint ein kurzer Hinweis und das Handy spielt weiter; später zeigt es nur das Cast-Symbol.", "Benachrichtigungen in der App-Sprache.", "Bluetooth-Autostart: Beim Hinzufügen erscheinen zuerst die bereits gekoppelten Kopfhörer und Lautsprecher mit Namen.", "Android Auto: „Weiter“ folgt der Reihenfolge des Rasters."]
+      }
+    },
+    {
+      "version": "1.7.0",
+      "notes": {
+        "en-US": ["New navigation: bottom bar (Radios, Podcasts, Spotify, YouTube), mini player and a \"+ Station\" button.", "Now Playing: station strip and a sleep timer showing minutes left.", "Android Auto: four tabs with a radio grid.", "Station subtitles now follow the app language.", "Export and import your settings as a JSON file (no keys included).", "Auto-start with Bluetooth devices (Android 12+).", "Saved songs: clear the list, with undo.", "New About page with what's new and a quick guide."],
+        "hu-HU": ["Új navigáció: alsó sáv (Rádiók, Podcastok, Spotify, YouTube), minilejátszó, „+ Állomás” gomb.", "Most szól: állomássáv és alvásidőzítő a hátralévő percekkel.", "Android Auto: négy fül, rácsos rádiólista.", "Az állomásfeliratok az app nyelvén jelennek meg.", "Beállítások exportja és importja JSON-fájlba (kulcsok nélkül).", "Indulás Bluetooth-eszközre (Android 12+).", "Mentett számok: lista ürítése visszavonással.", "Új Névjegy oldal újdonságokkal és rövid útmutatóval."],
+        "de-DE": ["Neue Navigation: Leiste unten (Radios, Podcasts, Spotify, YouTube), Mini-Player, Button „+ Sender“.", "Läuft gerade: Senderleiste und Sleep-Timer mit Restminuten.", "Android Auto: vier Tabs, Radios als Raster.", "Senderuntertitel in der App-Sprache.", "Einstellungen als JSON-Datei exportieren und importieren (ohne Schlüssel).", "Autostart mit Bluetooth-Geräten (Android 12+).", "Gespeicherte Titel: Liste leeren mit Rückgängig.", "Neue Info-Seite mit Neuigkeiten und Kurzanleitung."]
+      }
+    }
+  ]
+}

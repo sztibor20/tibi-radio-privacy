@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Hullám (de.tibi.radio)
 
-Stand: 14. Dezember 2026
+Stand: 15. Dezember 2026
 
 ## Verantwortlicher
 
@@ -80,7 +80,13 @@ Die App verbindet sich nur mit:
   (audiotag.info), AudD (audd.io; Standard-API oder Agent-API mit
   Prepaid-Guthaben) oder ACRCloud (acrcloud.com) –, wenn
   ein Titel ohne Songtitel des Senders gespeichert werden soll (siehe
-  unten).
+  unten),
+- GitHub Pages (sztibor20.github.io, Anbieter GitHub, Inc.), höchstens
+  einmal täglich, um die Datei whatsnew.json mit gegebenenfalls
+  korrigierten Texten der „Neuigkeiten“ abzurufen. Dabei sendet die App
+  nichts außer der gewöhnlichen HTTPS-Anfrage; personenbezogene Daten
+  werden nicht übertragen, der Server erhält nur technisch bedingt die
+  IP-Adresse. Ohne Verbindung zeigt die App die eingebauten Texte.
 
 Die Spotify-Funktion steuert die auf dem Gerät installierte Spotify-App
 über das Spotify App Remote SDK; die Wiedergabe erfolgt in der

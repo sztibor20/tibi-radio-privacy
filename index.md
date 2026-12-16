@@ -19,7 +19,8 @@ dem Starten von Inhalten in der Spotify-, YouTube- und YouTube-Music-App.
 ## Keine Erhebung personenbezogener Daten
 
 Die App erhebt, speichert und übermittelt keine personenbezogenen
-Daten an die Tila-Solutions GmbH oder an Dritte. Es gibt kein
+Daten an die Tila-Solutions GmbH und nur auf ausdrücklichen Wunsch des
+Nutzers an Dritte (Songerkennung, In Spotify speichern, siehe unten). Es gibt kein
 Benutzerkonto, keine Analyse- oder Tracking-Dienste und keine Werbung.
 
 ## Lokal gespeicherte Daten

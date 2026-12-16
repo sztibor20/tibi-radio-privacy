@@ -2,6 +2,14 @@
   "schema": 1,
   "versions": [
     {
+      "version": "1.8.1",
+      "notes": {
+        "en-US": ["Fixed: the widget showed \"Can't show content\" after it was added", "If the widget still can't load, it shows the station name and a play button", "Full-screen alarm, even on a locked phone: large time, Snooze and Stop buttons, or swipe", "Without the full-screen permission, the alarm settings warn you and open it with one tap"],
+        "hu-HU": ["Javítva: a widget felrakás után „Inhalt kann nicht angezeigt werden” hibát mutatott", "Ha a widget mégsem tud betölteni, állomásnév és lejátszás gomb jelenik meg", "Ébresztéskor teljes képernyős ébresztő zárolt telefonon is: nagy idő, Szundi és Leállítás gomb, húzással is", "Ha a teljes képernyő nincs engedélyezve, az Ébresztő beállítás figyelmeztet, és egy koppintással megnyitja"],
+        "de-DE": ["Behoben: Das Widget zeigte nach dem Hinzufügen „Inhalt kann nicht angezeigt werden“", "Falls das Widget doch nicht lädt, erscheinen Sendername und Wiedergabe-Taste", "Wecker im Vollbild, auch bei gesperrtem Handy: große Uhrzeit, Schlummern und Beenden, auch per Wischen", "Ohne Vollbild-Erlaubnis warnt die Wecker-Einstellung und öffnet sie mit einem Tippen"]
+      }
+    },
+    {
       "version": "1.8.0",
       "notes": {
         "en-US": ["Home screen widgets in three sizes: station, song, favorites, ♪+", "Radio alarm: several alarms, weekdays, fade-in, snooze, backup tone, included in the export", "Reconnects by itself on weak networks, switching to lower quality when needed", "Data usage: mobile and Wi-Fi per station, monthly limit with warnings", "Hand over to a speaker (e.g. Bose) when you get home", "Colors from the station logo, or pick your own", "Landscape and tablet layout"],

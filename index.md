@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Hullám (de.tibi.radio)
 
-Stand: 15. Dezember 2026
+Stand: 16. Dezember 2026
 
 ## Verantwortlicher
 
@@ -28,7 +28,8 @@ Senderliste, Favoriten, Podcast-Abos mit Wiedergabepositionen,
 heruntergeladene Podcast-Folgen, Spotify-Favoriten, ausgewählte
 YouTube-Kanäle, die je Sender gelernte Lautstärkeanpassung, per
 IP-Adresse hinzugefügte Lautsprecher, das gewählte Spotify-Speicherziel,
-die Liste der gespeicherten Songs und Einstellungen werden ausschließlich lokal auf dem Gerät gespeichert.
+die Liste der gespeicherten Songs, die Weckzeiten des Radioweckers, die
+aus den Senderlogos berechneten Farben und Einstellungen werden ausschließlich lokal auf dem Gerät gespeichert.
 Die Zugangsschlüssel (Tokens) für die Spotify-Verbindung werden
 verschlüsselt gespeichert (Schlüssel im Android Keystore) und sind von
 Backups und Geräteübertragungen ausgenommen. Sie werden beim Deinstallieren der App oder
@@ -173,6 +174,37 @@ keine Daten über das Internet an die Tila-Solutions GmbH oder an Dritte
 übermittelt. Für Google Cast nutzt die App die Google-Play-Dienste auf dem
 Gerät; für deren Verarbeitung gelten die Datenschutzbestimmungen von
 Google.
+
+Ist „Beim Heimkommen an Lautsprecher übergeben“ eingeschaltet (standardmäßig
+aus), prüft die App während der Wiedergabe, sobald sich das Gerät mit
+einem WLAN verbindet, mit derselben lokalen Suche, ob der gewählte
+Lautsprecher dort antwortet, und bietet die Übergabe per Benachrichtigung
+an oder übergibt automatisch. Dafür wird weder der Standort noch der
+Name des WLANs ermittelt; die App erfährt von Android nur, dass eine
+WLAN-Verbindung besteht. Suche, Ergebnis und Entscheidung werden nur im
+lokalen Protokoll der App auf dem Gerät vermerkt.
+
+## Radiowecker
+
+Für den Radiowecker speichert die App die eingestellten Weckzeiten,
+Wochentage, Sender und Lautstärke nur lokal und plant sie über den
+Wecker-Dienst von Android (Berechtigung „Wecker und Erinnerungen“, die
+erst beim Einschalten eines Weckers angefragt wird). Beim Wecken spielt
+die App den gewählten Sender wie bei einer normalen Wiedergabe; ist er
+nicht erreichbar, ertönt ein Weckton des Geräts. Dabei werden keine Daten
+an die Tila-Solutions GmbH oder an Dritte übermittelt.
+
+## Datenverbrauch
+
+Die App zählt die von ihr selbst übertragene Datenmenge, getrennt nach
+mobilen Daten und WLAN sowie nach Sender, Podcast-Downloads,
+Songerkennung und Sonstigem, um sie in den Einstellungen anzuzeigen und
+optional vor einem selbst gesetzten Monatslimit zu warnen. Gezählt werden
+nur Byte-Mengen und Wiedergabezeiten je Tag, keine Inhalte und keine
+Adressen. Die Zahlen werden ausschließlich lokal auf dem Gerät
+gespeichert (tageweise mindestens 13 Monate, danach zu Monatswerten
+zusammengefasst), nicht übertragen und lassen sich in der App jederzeit
+zurücksetzen.
 
 ## Automatischer Start mit Bluetooth-Geräten
 

@@ -2,6 +2,14 @@
   "schema": 1,
   "versions": [
     {
+      "version": "1.8.2",
+      "notes": {
+        "en-US": ["Fixed: after play or pause, the wide widget sometimes switched to a simple view without favorites", "The widget fills its space, with no empty dark frame around it", "The widget can be resized freely; smaller shows fewer favorites, larger shows bigger logos", "If the widget still hits an error, it redraws itself first and logs the cause in the debug log"],
+        "hu-HU": ["Javítva: a széles widget lejátszás vagy szünet után néha egyszerű nézetre váltott, és eltűntek a kedvencek", "A widget kitölti a helyét, nincs körülötte üres sötét keret", "A widget szabadon átméretezhető; kisebb méretben kevesebb kedvenc fér el, nagyobban nagyobbak a logók", "Ha a widget mégis hibát kap, előbb újrarajzolja magát, és az ok a Hibanaplóba kerül"],
+        "de-DE": ["Behoben: Das breite Widget wechselte nach Wiedergabe oder Pause manchmal in eine einfache Ansicht ohne Favoriten", "Das Widget füllt seinen Platz aus, ohne leeren dunklen Rahmen", "Das Widget lässt sich frei skalieren; kleiner zeigt es weniger Favoriten, größer größere Logos", "Tritt doch ein Fehler auf, zeichnet es sich zuerst neu, und die Ursache steht im Fehlerprotokoll"]
+      }
+    },
+    {
       "version": "1.8.1",
       "notes": {
         "en-US": ["Fixed: the widget showed \"Can't show content\" after it was added", "If the widget still can't load, it shows the station name and a play button", "Full-screen alarm, even on a locked phone: large time, Snooze and Stop buttons, or swipe", "Without the full-screen permission, the alarm settings warn you and open it with one tap"],
